@@ -58,7 +58,7 @@ Examples:
       },
       model: 'Grader',
       models: {
-        'gemini-3.8-flash': { label: 'Gemini 3.8 Flash', blurb: 'Balanced — recommended' },
+        'gemini-4-hydrogen': { label: 'Gemini 4 Hydrogen', blurb: 'Balanced — recommended' },
         'gemini-3.1-pro-preview': { label: 'Gemini 3.1 Pro', blurb: 'Deepest reasoning, slowest' },
         'gemini-3.5-flash-lite': { label: 'Gemini 3.5 Flash Lite', blurb: 'Fastest, lightest feedback' },
       },
@@ -173,7 +173,7 @@ Examples:
       },
       model: '채점 모델',
       models: {
-        'gemini-3.8-flash': { label: 'Gemini 3.8 Flash', blurb: '균형형 — 추천' },
+        'gemini-4-hydrogen': { label: 'Gemini 4 Hydrogen', blurb: '균형형 — 추천' },
         'gemini-3.1-pro-preview': { label: 'Gemini 3.1 Pro', blurb: '가장 깊은 추론, 가장 느림' },
         'gemini-3.5-flash-lite': { label: 'Gemini 3.5 Flash Lite', blurb: '가장 빠르고 가벼운 피드백' },
       },

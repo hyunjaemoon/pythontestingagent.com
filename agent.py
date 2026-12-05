@@ -4,12 +4,12 @@ import random
 import json
 
 # Grader models the UI lets a learner pick between. Gemini 2.5 is deprecated
-# and no longer offered; everything here is Gemini 3.x. Keys are the stable
+# and no longer offered; everything here is Gemini 3.x or 4. Keys are the stable
 # ids the API accepts — the UI sends one of these back on /grade.
 # `label`/`blurb` are what the selector renders, `tier` drives its ordering.
 GRADER_MODELS = {
-    "gemini-3.8-flash": {
-        "label": "Gemini 3.8 Flash",
+    "gemini-4-hydrogen": {
+        "label": "Gemini 4 Hydrogen",
         "blurb": "Balanced — the default grader.",
     },
     "gemini-3.1-pro-preview": {
@@ -22,13 +22,13 @@ GRADER_MODELS = {
     },
 }
 
-DEFAULT_GRADER_MODEL = "gemini-3.8-flash"
+DEFAULT_GRADER_MODEL = "gemini-4-hydrogen"
 
 # Question generation is a creative-but-cheap task and is not user-selectable;
 # it always runs on the lightest model.
 GENERATOR_MODEL = "gemini-3.5-flash-lite"
 
-# Gemini 3.x is served from the `global` endpoint, not a regional one.
+# Gemini 3.x and 4 are served from the `global` endpoint, not a regional one.
 vertexai.init(project="python-testing-agent", location="global")
 
 
